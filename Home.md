@@ -1,1 +1,1 @@
-Welcome to the BSDFViewer wiki!
+Welcome to the BSDFProcessor wiki!
